@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网页</title>
+    <style>
+        /* CSS 样式：用来美化页面外观 */
+        body {
+            font-family: "微软雅黑", sans-serif;
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .btn {
+            padding: 10px 22px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        .btn:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <h1>欢迎</h1>
+    <p>这是一段普通文字，网页上所有可见的内容，都写在 body 标签里面。</p>
+    <p>你可以在这里添加各种元素：</p>
+    <ul>
+        <li>文字和标题</li>
+        <li>图片和视频</li>
+        <li>按钮和输入框</li>
+        <li>表格和列表</li>
+    </ul>
+
+    <button class="btn" onclick="sayHello()">点击我试试</button>
+
+    <script>
+        // JavaScript 代码：实现页面交互效果
+        function sayHello() {
+            alert("恭喜你，成功变傻！");
+        }
+    </script>
+    <img src="https://img2.baidu.com/it/u=3347959120,3786792404&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=800" alt="Rex">
+</body>
+</html>
